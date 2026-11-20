@@ -4,3 +4,5 @@
 v2/
 # VSL complète : 143 Mo, au-dessus de la limite GitHub de 100 Mo par fichier
 media/mickael-wu-vsl.mp4
+_new/
+.claude/

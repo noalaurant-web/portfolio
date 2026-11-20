@@ -24,14 +24,17 @@ window.PORTFOLIO = {
   trusted: [
     { name: 'Arntreal', client: 'arntreal', url: 'https://www.instagram.com/arntreal.co/?hl=fr', pp: 'assets/pp/arntreal.jpg' },
     { name: 'Fady', client: 'fady', url: 'https://www.instagram.com/fady.app', pp: 'assets/pp/fady.jpg' },
+    { name: 'Félix Beauregard', subs: '91,5 K', net: 'YouTube', client: 'felix', url: 'https://www.youtube.com/@felixbeauregard', pp: 'assets/pp/felix.jpg' },
+    { name: 'Gaspard Dobosz', subs: '1,2 K', net: 'YouTube', client: 'gaspard', url: 'https://www.youtube.com/@GaspardDobosz', pp: 'assets/pp/gaspard.jpg' },
     { name: 'Iori', subs: '1,7 M', net: 'TikTok', client: 'iori', url: 'https://www.tiktok.com/@iroytoutcourt_', pp: 'assets/pp/iori.jpg' },
+    { name: 'Lost2Free', subs: '41 K', net: 'Instagram', client: 'lost2free', url: 'https://www.instagram.com/lost2free/', pp: 'assets/pp/lost2free.jpg' },
+    { name: 'Ludjy Reclair', subs: '25 K', net: 'Instagram', client: 'ludjy', url: 'https://www.instagram.com/ludjy/', pp: 'assets/pp/ludjy.jpg' },
     { name: 'Mickael Wu', subs: '119 K', net: 'TikTok', client: 'mickaelwu', url: 'https://www.tiktok.com/@mickaelwu9', pp: 'assets/pp/mickaelwu.jpg' },
     { name: 'Mohasmile', subs: '1,1 M', net: 'TikTok', client: 'mohasmile', url: 'https://www.tiktok.com/@mohasmilefr?lang=fr', pp: 'assets/pp/mohasmile.jpg' },
-    { name: 'Naali', client: 'naali', url: 'https://naali.fr/', pp: 'assets/pp/naali.png' },
     { name: 'Nightpass', client: 'nightpass', url: 'https://www.tiktok.com/@nightpass_app?lang=fr', pp: 'assets/pp/nightpass.jpg' },
     { name: 'Ribeifoot', subs: '52 K', net: 'YouTube', client: 'ribeifoot', url: 'https://www.youtube.com/@Ribeifoot', pp: 'assets/pp/ribeifoot.jpg' },
     { name: 'Shannen', subs: '28 K', net: 'YouTube', client: 'shannen', url: 'https://www.youtube.com/@Shannenlouiz', pp: 'assets/pp/shannen.jpg' },
-    { name: 'Theo Audace', subs: '1,3 M', net: 'TikTok', client: 'theoaudace', url: 'https://www.tiktok.com/@theo.audace?lang=fr', pp: 'assets/pp/theoaudace.jpg' },
+    { name: 'Terry Khennavong', subs: '7 K', net: 'Instagram', client: 'terry', url: 'https://www.instagram.com/terry_kh/', pp: 'assets/pp/terry.jpg' },
   ],
 
   clients: [
@@ -49,24 +52,48 @@ window.PORTFOLIO = {
       ],
     },
     {
-      id: 'theoaudace', name: 'Theo Audace', platform: 'TikTok', handle: '@theo.audace',
-      url: 'https://www.tiktok.com/@theo.audace?lang=fr', logo: 'assets/pp/theoaudace.jpg',
-      accent: '#ff8a1f', tags: ['TikTok', 'Formats courts'],
-      blurb: 'Formats courts montés pour TikTok.',
+      id: 'felix', name: 'Félix Beauregard', platform: 'YouTube', handle: '@felixbeauregard',
+      url: 'https://www.youtube.com/@felixbeauregard', logo: 'assets/pp/felix.jpg',
+      accent: '#ff3b3b', tags: ['Vlog', 'Montage', 'Motion design'],
+      blurb: 'Intro de vlog YouTube : montage et motion design pour une chaîne à 91,5K abonnés.',
       media: [
-        { src: 'media/theo-audace-1.mp4', preview: 'media/previews/theo-audace-1.mp4', poster: 'media/posters/theo-audace-1.jpg', o: 'v' },
-        { src: 'media/theo-audace-2.mp4', preview: 'media/previews/theo-audace-2.mp4', poster: 'media/posters/theo-audace-2.jpg', o: 'v' },
-        { src: 'media/theo-audace-3.mp4', preview: 'media/previews/theo-audace-3.mp4', poster: 'media/posters/theo-audace-3.jpg', o: 'v' },
+        { src: 'media/felix-1.mp4', preview: 'media/previews/felix-1.mp4', poster: 'media/posters/felix-1.jpg', o: 'h', tag: 'Intro vlog' },
       ],
     },
     {
-      id: 'naali', name: 'Naali', platform: 'Site web', handle: 'naali.fr',
-      url: 'https://naali.fr/', logo: 'assets/pp/naali.png',
-      accent: '#ffd23f', tags: ['Ads', 'Hooks & CTA'],
-      blurb: 'Publicités verticales déclinées en variantes de hooks et de CTA.',
+      id: 'gaspard', name: 'Gaspard Dobosz', platform: 'YouTube', handle: '@GaspardDobosz',
+      url: 'https://www.youtube.com/@GaspardDobosz', logo: 'assets/pp/gaspard.jpg',
+      accent: '#ff5a36', tags: ['VSL', 'Motion design'],
+      blurb: 'VSL pour Reseller 2.0 : dérush, montage et une trentaine de motions sur mesure.',
       media: [
-        { src: 'media/naali-1.mp4', preview: 'media/previews/naali-1.mp4', poster: 'media/posters/naali-1.jpg', o: 'v' },
-        { src: 'media/naali-2.mp4', preview: 'media/previews/naali-2.mp4', poster: 'media/posters/naali-2.jpg', o: 'v' },
+        { src: 'media/gaspard-1.mp4', preview: 'media/previews/gaspard-1.mp4', poster: 'media/posters/gaspard-1.jpg', o: 'h', tag: 'VSL' },
+      ],
+    },
+    {
+      id: 'terry', name: 'Terry Khennavong', platform: 'Instagram', handle: '@terry_kh',
+      url: 'https://www.instagram.com/terry_kh/', logo: 'assets/pp/terry.jpg',
+      accent: '#3d8bff', tags: ['YouTube', 'Long format', 'Motion design'],
+      blurb: 'Vidéo YouTube de 15 minutes : montage rythmé, zooms et motion design.',
+      media: [
+        { src: 'media/terry-1.mp4', preview: 'media/previews/terry-1.mp4', poster: 'media/posters/terry-1.jpg', o: 'h', tag: 'YouTube · 15 min' },
+      ],
+    },
+    {
+      id: 'ludjy', name: 'Ludjy Reclair', platform: 'Instagram', handle: '@ludjy',
+      url: 'https://www.instagram.com/ludjy/', logo: 'assets/pp/ludjy.jpg',
+      accent: '#ffb02e', tags: ['YouTube', 'Personal branding'],
+      blurb: 'Vidéo YouTube sur le personal branding, montée et habillée.',
+      media: [
+        { src: 'media/ludjy-1.mp4', preview: 'media/previews/ludjy-1.mp4', poster: 'media/posters/ludjy-1.jpg', o: 'h', tag: 'YouTube' },
+      ],
+    },
+    {
+      id: 'lost2free', name: 'Lost2Free', platform: 'Instagram', handle: '@lost2free',
+      url: 'https://www.instagram.com/lost2free/', logo: 'assets/pp/lost2free.jpg',
+      accent: '#2fd6a0', tags: ['Vlog', 'Reels'],
+      blurb: 'Vlog vertical monté pour Instagram.',
+      media: [
+        { src: 'media/lost2free-1.mp4', preview: 'media/previews/lost2free-1.mp4', poster: 'media/posters/lost2free-1.jpg', o: 'v', tag: 'Vlog' },
       ],
     },
     {
@@ -168,13 +195,6 @@ window.PORTFOLIO = {
         { src: 'media/mohasmile-2.mp4', preview: 'media/previews/mohasmile-2.mp4', poster: 'media/posters/mohasmile-2.jpg', o: 'v' },
         { src: 'media/mohasmile-3.mp4', preview: 'media/previews/mohasmile-3.mp4', poster: 'media/posters/mohasmile-3.jpg', o: 'v' },
       ],
-    },
-    {
-      id: 'b4cars', name: 'B4cars.exe', platform: 'Instagram', handle: '@b4cars.exe',
-      url: 'https://www.instagram.com/b4cars.exe/?hl=fr', logo: 'assets/pp/b4cars.jpg',
-      accent: '#ff6f1a', tags: ['Automobile', 'Reels'],
-      blurb: 'Edit automobile nerveux.',
-      media: [{ src: 'media/b4cars-1.mp4', preview: 'media/previews/b4cars-1.mp4', poster: 'media/posters/b4cars-1.jpg', o: 'v' }],
     },
     {
       id: 'nightpass', name: 'Nightpass', platform: 'Instagram', handle: '@nightpass_app',
