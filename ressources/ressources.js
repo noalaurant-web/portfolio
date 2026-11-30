@@ -60,3 +60,20 @@
     });
   });
 })();
+
+// bouton flottant : apparaît quand le bouton du haut sort de l'écran, s'efface sur le bloc final
+(() => {
+  const fl = document.querySelector('[data-float]');
+  if (!fl) return;
+  const btns = [...document.querySelectorAll('.hf-wrap:not(.hf-wrap--float)')];
+  const seen = new Set();
+  const upd = () => {
+    const on = seen.size === 0 && scrollY > 200;
+    fl.classList.toggle('is-on', on);
+    fl.setAttribute('aria-hidden', on ? 'false' : 'true');
+    fl.querySelector('a').tabIndex = on ? 0 : -1;
+  };
+  const io = new IntersectionObserver((es) => { es.forEach((e) => e.isIntersecting ? seen.add(e.target) : seen.delete(e.target)); upd(); });
+  btns.forEach((b) => io.observe(b));
+  addEventListener('scroll', upd, { passive: true });
+})();
