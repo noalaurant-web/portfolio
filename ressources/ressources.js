@@ -41,3 +41,22 @@
     });
   });
 })();
+
+// bouton magnétique : suit doucement la souris, revient en ease in-out
+(() => {
+  if (matchMedia('(hover: none), (prefers-reduced-motion: reduce)').matches) return;
+  document.querySelectorAll('[data-mag]').forEach((b) => {
+    const zone = b.parentElement, K = .35, MAX = 22;
+    zone.addEventListener('mousemove', (e) => {
+      const r = zone.getBoundingClientRect();
+      const dx = (e.clientX - (r.left + r.width / 2)) * K, dy = (e.clientY - (r.top + r.height / 2)) * K;
+      b.classList.add('is-mag');
+      b.style.setProperty('--mx', Math.max(-MAX, Math.min(MAX, dx)) + 'px');
+      b.style.setProperty('--my', Math.max(-MAX, Math.min(MAX, dy)) + 'px');
+    });
+    zone.addEventListener('mouseleave', () => {
+      b.classList.remove('is-mag');
+      b.style.setProperty('--mx', '0px'); b.style.setProperty('--my', '0px');
+    });
+  });
+})();
