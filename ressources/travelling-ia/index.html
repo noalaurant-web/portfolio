@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Le travelling IA : le workflow complet — Mockup Production</title>
+<meta name="description" content="Comment transformer une simple facecam fixe en plan de cinéma avec l’IA : travelling Seedance 2.5, tenue et objets avec Genjutsu. Toutes les étapes et tous les prompts, à copier.">
+<meta property="og:site_name" content="Mockup Production">
+<meta property="og:title" content="Le travelling IA : le workflow complet">
+<meta property="og:description" content="D’une facecam fixe à un plan de cinéma : toutes les étapes et tous les prompts, à copier.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mockup-production.com/ressources/travelling-ia/">
+<meta property="og:image" content="https://mockup-production.com/media/ressources/travelling-ia/04-final.jpg">
+<meta name="theme-color" content="#09090a">
+<link rel="icon" type="image/png" sizes="48x48" href="../../assets/favicon-48.png">
+<link rel="icon" type="image/png" sizes="512x512" href="../../assets/favicon-512.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css?v=202610262030">
+<link rel="stylesheet" href="../ressources.css?v=202611300700">
+</head>
+<body class="rs-page">
+
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="nav__logo" href="../../" aria-label="Mockup Production — retour au portfolio"><img src="../../assets/favicon-512.png" alt="" width="34" height="34"><span>Mockup Production</span></a>
+  <nav class="nav__links" aria-label="Navigation">
+    <a href="../../">Portfolio</a>
+    <a href="../../#work">Projets</a>
+    <a class="is-on" href="../" aria-current="page">Ressources</a>
+    <a href="../../#contact">Contact</a>
+  </nav>
+  <a class="nav__cta" data-wa href="https://wa.me/33769776056" target="_blank" rel="noopener"><i class="dot"></i> Une question ?</a>
+</header>
+
+<main>
+
+  <!-- EN-TÊTE -->
+  <section class="wf-hero">
+    <div>
+      <p class="wf-crumb mono"><a href="../">Ressources</a> / Workflow IA</p>
+      <h1 class="rs-h1">Le travelling <em>IA</em></h1>
+      <p class="rs-lead">Comment j’ai transformé une facecam fixe, filmée sur un bureau, en plan de cinéma : un mouvement de caméra, une nouvelle tenue, des billets et une arme. Tout le workflow de A à Z, avec <b>les vrais prompts</b> que j’ai utilisés, à copier.</p>
+      <div class="wf-meta mono">
+        <span>3 étapes</span>
+        <span>4 générations</span>
+        <span>Claude · Seedance 2.5 · ChatGPT · Genjutsu</span>
+      </div>
+      <nav class="wf-toc mono" aria-label="Sommaire">
+        <a href="#tournage">00 Le tournage</a>
+        <a href="#mouvement">01 Le mouvement</a>
+        <a href="#tenue">02 La tenue</a>
+        <a href="#objets">03 Les objets</a>
+        <a href="#pieges">Les pièges</a>
+      </nav>
+    </div>
+    <figure class="wf-phone rv">
+      <video id="tuto" src="../../media/ressources/travelling-ia/tuto.mp4" poster="../../media/ressources/travelling-ia/tuto.jpg" muted loop playsinline preload="metadata" data-auto></video>
+      <button class="wf-sound mono" type="button" data-sound="tuto">🔇 Activer le son</button>
+    </figure>
+  </section>
+
+  <!-- AVANT / APRÈS -->
+  <section class="wf-ba rv">
+    <span class="mono rs-k">Le résultat, étape par étape</span>
+    <h2 class="rs-h2">Un seul rush, <em>quatre plans</em></h2>
+    <div class="wf-ba__row">
+      <figure class="wf-clip"><video src="../../media/ressources/travelling-ia/01-rush.mp4" poster="../../media/ressources/travelling-ia/01-rush.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono"><i>00</i>Le rush fixe</figcaption></figure>
+      <figure class="wf-clip"><video src="../../media/ressources/travelling-ia/02-travelling.mp4" poster="../../media/ressources/travelling-ia/02-travelling.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono"><i>01</i>Le travelling</figcaption></figure>
+      <figure class="wf-clip"><video src="../../media/ressources/travelling-ia/03-tenue.mp4" poster="../../media/ressources/travelling-ia/03-tenue.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono"><i>02</i>La tenue</figcaption></figure>
+      <figure class="wf-clip"><video src="../../media/ressources/travelling-ia/04-final.mp4" poster="../../media/ressources/travelling-ia/04-final.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono"><i>03</i>Les objets</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- OUTILS -->
+  <section class="wf-ba rv">
+    <span class="mono rs-k">Ce qu’il te faut</span>
+    <h2 class="rs-h2">Les <em>outils</em></h2>
+    <div class="wf-tools">
+      <div class="wf-tool"><b>Une caméra fixe</b><span>Moi : DJI Osmo Pocket en 4K, posée sur le bureau.</span></div>
+      <div class="wf-tool"><b>Claude</b><span>Écrit tous les prompts à partir d’une phrase en français.</span></div>
+      <div class="wf-tool"><b>Higgsfield · Seedance 2.5</b><span>Crée le mouvement de caméra à partir du rush.</span></div>
+      <div class="wf-tool"><b>ChatGPT · GPT Image</b><span>Génère le character sheet de la tenue.</span></div>
+      <div class="wf-tool"><b>Higgsfield · Genjutsu</b><span>Mode Objects swap : change la tenue et ajoute les objets.</span></div>
+      <div class="wf-tool"><b>Premiere Pro</b><span>Découpe du rush, export et montage final.</span></div>
+    </div>
+    <div class="wf-note" style="margin-top:22px"><span class="wf-note__k">La règle d’or</span><b>Une seule modification à la fois.</b> D’abord le mouvement, puis les cosmétiques (tenue, objets). Si tu demandes tout d’un coup, l’IA se perd et tu perds ton visage.</div>
+  </section>
+
+  <!-- 00 TOURNAGE -->
+  <section class="wf-step rv" id="tournage">
+    <div class="wf-step__head">
+      <span class="wf-step__n">00</span>
+      <h2 class="rs-h2">Le tournage</h2>
+      <p class="rs-p">Tout part d’une facecam classique. Plus elle est propre, plus l’IA garde tes traits.</p>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">A</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Filmer le rush</h3>
+        <ul class="rs-list">
+          <li><b>Caméra fixe</b>, sur pied ou posée sur le bureau. Pas de mouvement : c’est l’IA qui le crée.</li>
+          <li><b>Le visage bien visible</b>, face caméra, bien éclairé. C’est ce qui permet à l’IA de garder tes traits quand elle change l’angle.</li>
+          <li><b>Un décor riche</b> (fenêtres, ville, bureau) : le travelling n’en sera que plus spectaculaire grâce à la parallaxe.</li>
+          <li>Moi : DJI Osmo Pocket en 4K à 30 i/s, grand angle, à hauteur de bureau, en fin de journée.</li>
+          <li>Si tu filmes en D-Log, pose la LUT officielle DJI (D-Log M → Rec.709) <b>avant</b> d’exporter : l’IA doit recevoir une image étalonnée.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">B</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Préparer l’extrait</h3>
+        <ul class="rs-list">
+          <li>Coupe <b>un seul passage continu</b>, sans coupe, de 4 à 15 secondes. Le mien fait 7,1 s.</li>
+          <li>Exporte en <b>H.264, 1920×1080</b>, environ 10 Mb/s, avec l’option <b>Fast Start</b> cochée.</li>
+          <li>Genjutsu refuse les vidéos de moins de 4 s ou de plus de 30 s.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 MOUVEMENT -->
+  <section class="wf-step rv" id="mouvement">
+    <div class="wf-step__head">
+      <span class="wf-step__n">01</span>
+      <h2 class="rs-h2">Le mouvement</h2>
+      <p class="rs-p">Seedance 2.5 refilme ta prise sous un nouvel angle, avec un vrai mouvement de caméra, en gardant tes gestes et ta bouche à l’identique.</p>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">A</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Décris le mouvement à Claude</h3>
+        <p class="rs-p">Pas besoin de parler « prompt ». Tu donnes ton rush à Claude et tu décris le mouvement en une phrase :</p>
+        <div class="wf-msg"><span class="wf-msg__av">Toi</span><p class="wf-msg__b"><small>Message à Claude</small>Fais-moi un prompt pour Seedance 2.5 : ajoute à ce rush un travelling circulaire de gauche vers la droite.</p></div>
+        <p class="rs-p">Claude analyse la vidéo (décor, lumière, gestes seconde par seconde) et te rend un prompt complet. Voici celui qui a donné mon plan :</p>
+        <figure class="pr"><div class="pr__top"><span class="pr__t mono"><i>Prompt Seedance 2.5</i>le travelling</span><button class="pr__copy" type="button">Copier</button></div><div class="pr__code"><pre>TASK
+Using @Video 1, generate an 8-second, 16:9 photoreal live-action video: ONE continuous shot, no cuts. Every movement, expression, gesture, gaze, head move and lip movement of the man matches @Video 1 frame by frame. The new camera is an extra camera that was rolling at the same moment in the same room, filming the same performance — not a re-enactment. Every second of the output = the same second of @Video 1 (7.1 s long; 7.1–8.0 s: he finishes his last gesture, hands settling in front of his chest). No speeding up, slowing down, freezing, skipping or repeating.
+
+THE ORIGINAL — @Video 1: one continuous static shot, wide-angle lens (about 20 mm), low at desk height, frontal.
+The man: early twenties, short dark curly hair, thin round black glasses, light moustache, slim and toned, a black ribbed V-neck tank top. He sits on a light-grey mesh office chair behind a long light-oak desk, an open black laptop on his left. He talks with both hands in front of his chest.
+The room: a high-floor apartment office. Behind him a full wall of floor-to-ceiling windows with black mullions; outside, a hazy city skyline, a white modern building with louvres on the left, towers on the right. White ceiling with a sculptural pendant lamp of amber glass petals. On the other side of the room: a warm white wall, a low dark-wood sideboard, a grey sofa, a tall plant.
+
+THE LIGHT — COPY @Video 1 EXACTLY. DO NOT RE-LIGHT, DO NOT GRADE, DO NOT ADD MOOD.
+This is the most important rule after RULE 0. The light of the output must be indistinguishable from @Video 1, so it can be cut directly against the original shot:
+— Bright, airy, soft, low-contrast natural daylight at dusk. NOT a dramatic sunset, NOT golden hour, NOT moody, NOT dark.
+— The sky through the windows is pale blue at the top, fading softly to a light peach-pink haze at the horizon; the sky is readable, not blown out, not saturated orange.
+— No direct sun, no hard light, no strong rim light, no silhouette. He is NOT backlit into darkness.
+— The room is evenly and brightly lit: the white ceiling reads clearly light grey-white, the walls are light, the desk top is bright pale oak.
+— His face and body are softly and evenly lit from the front and from the room, the same brightness as in @Video 1: natural skin tone, open shadows, his eyes clearly visible, details visible in his black tank top.
+— Same exposure, same neutral-to-slightly-cool white balance, same low contrast, same soft shadows, same colour, same sharpness and grain as @Video 1.
+— The only light sources are the daylight from the window wall and the soft ambient light of the room. No lamps on stands, no LED panels, no softboxes, no added lights, no light leaks, no vignette.
+
+THE PERFORMANCE TRACK (his right / his left; in the original frame his RIGHT hand is on screen-left):
+· 0.0–7.1 s: he talks continuously, looking at the original viewpoint (in front of the desk, at desk height). Both hands stay in front of his chest, above the desk: fingers loosely curved, hands turning, circling and crossing over each other in small explanatory gestures, exactly as in @Video 1 at each moment.
+· 7.1–8.0 s: his hands settle in front of his chest.
+
+THE SHOT (00.0–08.0) — LOW SLOW LATERAL DOLLY:
+The camera is low, at desk-top height, about 2 m from him, slightly to his left (laptop side), and slides slowly and smoothly sideways on a straight rail from HIS LEFT toward HIS RIGHT (the scene drifts from screen-right to screen-left), about 1.5 m over the 8 seconds, always aimed at him. The black laptop passes in the near foreground with gentle parallax, the window wall and skyline drift slowly behind him. Medium shot: head, shoulders, chest and both hands visible above the desk. Silk-smooth, constant speed, no shake. He keeps looking at the original viewpoint, never at our lens.
+
+RULE 0 — THE MAN IS 1:1 WITH @Video 1 (overrides everything)
+— In every frame, every part of him is in exactly the same 3D position as in the same frame of @Video 1: head, face, shoulders, elbows, wrists, every finger. Same gestures, same hand shapes, same timing, same size. Right hand stays right hand. Nothing added, removed, simplified, mirrored or re-acted. Same expressions, same mouth shapes in perfect sync with the original audio. He stays seated; the chair does not swivel.
+— IDENTITY: the same man — face, curls, glasses, moustache, black tank top — unchanged, not beautified.
+
+FAILURE:
+— LIGHT: darker than @Video 1; higher contrast; a moody, cinematic or dramatic grade; a golden-hour or orange sunset look; a saturated sky; his face in shadow or darker than in @Video 1; a silhouette or strong backlight; a dark ceiling or dark room; a warmer or cooler white balance than @Video 1; any lamp on a stand, LED panel or softbox; vignette.
+— Any cut, dissolve; a camera that shakes, stops or moves in the wrong direction; him looking at our lens.
+— Any gesture missing, changed, late, early, mirrored; extra or fused fingers; lipsync off.
+— Room changing, objects morphing; other people; doubled characters; glasses changing shape; tank top changing.
+— Waxy skin, AI look; any text, logo or subtitles; music.
+
+AUDIO: silent.</pre></div><button class="pr__more" type="button">Voir le prompt complet ↓</button></figure>
+        <p class="rs-p">Pourquoi il marche : il décrit <b>le rush d’origine</b> en détail, verrouille <b>la lumière</b> (pour que le plan se raccorde au vrai), décrit <b>les gestes seconde par seconde</b>, puis donne le mouvement et une liste d’<b>échecs à éviter</b>. Le bloc « RULE 0 » rappelle que la personne doit rester identique image par image.</p>
+      </div>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">B</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Génère sur Higgsfield</h3>
+        <ol class="rs-list">
+          <li>Ouvre <b>Seedance 2.5</b> sur <a href="https://higgsfield.ai?fpr=noah-5e94a0" target="_blank" rel="noopener sponsored" style="color:var(--accent)">Higgsfield</a> (jusqu’à -50 % sur ton premier abonnement avec ce lien).</li>
+          <li>Ajoute ton rush en <b>vidéo de référence</b> : il devient <code>@Video 1</code> dans le prompt.</li>
+          <li>Colle le prompt de Claude.</li>
+          <li>Fais d’abord un <b>test en 480p</b> (brouillon) : ça coûte beaucoup moins de crédits.</li>
+          <li>Si le mouvement te plaît, relance <b>en qualité max (1080p)</b> avec le même prompt.</li>
+        </ol>
+        <dl class="wf-set">
+          <div><dt>Modèle</dt><dd>Seedance 2.5</dd></div>
+          <div><dt>Entrée</dt><dd>Vidéo de référence</dd></div>
+          <div><dt>Durée</dt><dd>8 s</dd></div>
+          <div><dt>Format</dt><dd>16:9</dd></div>
+          <div><dt>Audio</dt><dd>Désactivé</dd></div>
+          <div><dt>Test puis final</dt><dd>480p → 1080p</dd></div>
+        </dl>
+        <figure class="wf-duo">
+          <div class="wf-clip"><video src="../../media/ressources/travelling-ia/01-rush.mp4" poster="../../media/ressources/travelling-ia/01-rush.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono">Avant</figcaption></div>
+          <div class="wf-clip"><video src="../../media/ressources/travelling-ia/02-travelling.mp4" poster="../../media/ressources/travelling-ia/02-travelling.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono"><i>●</i>Après Seedance</figcaption></div>
+        </figure>
+        <div class="wf-note"><span class="wf-note__k">Astuce</span>Le son de Seedance est coupé : au montage, tu remets <b>le son de ton rush d’origine</b> sous le plan IA. Les lèvres sont calées dessus.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 TENUE -->
+  <section class="wf-step rv" id="tenue">
+    <div class="wf-step__head">
+      <span class="wf-step__n">02</span>
+      <h2 class="rs-h2">La tenue</h2>
+      <p class="rs-p">On garde le plan Seedance et on ne change que les vêtements. Il faut d’abord une image de référence propre de la tenue : le character sheet.</p>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">A</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Le character sheet avec ChatGPT</h3>
+        <p class="rs-p">Décris la tenue à Claude (ou envoie-lui une photo d’inspiration) et demande-lui un prompt pour GPT Image :</p>
+        <div class="wf-msg"><span class="wf-msg__av">Toi</span><p class="wf-msg__b"><small>Message à Claude</small>Fais-moi un prompt pour GPT Image : un character sheet de cette tenue, façon « homme invisible », sur fond gris, avec des lunettes de soleil chrome.</p></div>
+        <p class="rs-p">Colle le prompt dans ChatGPT (GPT Image) avec tes photos d’inspiration :</p>
+        <figure class="pr"><div class="pr__top"><span class="pr__t mono"><i>Prompt GPT Image</i>character sheet de la tenue</span><button class="pr__copy" type="button">Copier</button></div><div class="pr__code"><pre>Use the attached photos ONLY as references: reproduce exactly the outfit of the full-body photo (same jacket, knit, trousers and shoes — same cut, proportions, length, volume and leather shine) and the sunglasses design of the sunglasses photo. Ignore the person, the cap, the camera, the room, the sofa and the box.
+
+Fashion character sheet, "invisible man" ghost-mannequin style: the clothes are worn by an invisible body, NO head, NO face, NO hands, NO skin visible, garments and accessories float in place exactly as if worn by a tall athletic man. Seamless light grey studio background (#D9D9D9), soft diffused studio lighting, soft shadow under the feet, ultra-realistic product photography, high fabric detail, editorial lookbook quality.
+
+Layout: wide 16:9 sheet split in two with a thin white gap.
+- LEFT HALF: close-up bust view, front — floating sunglasses at eye height just above the collar, upper outfit filling the frame (glossy leather, collar, silver zips, ribbed knit).
+- RIGHT HALF: two full-body views side by side — FRONT view and 3/4 view — same outfit, relaxed confident standing pose, floating slightly above the ground.
+
+Outfit (total black with chrome accents, NO cap, NO hat, NO jewelry):
+- Y2K wraparound sport sunglasses: sleek curved one-piece frame in high-polish mirror CHROME silver with sharp liquid-metal reflections, narrow aerodynamic oval shape, thick sculpted temples with a row of diagonal slanted cut-out grooves, dark smoke-black opaque lenses with a subtle glossy reflection. Premium luxury finish.
+- Cropped boxy black leather jacket: SMOOTH GLOSSY leather with soft light reflections (not matte, not heavily wrinkled), very wide dropped shoulders, boxy straight body ending at the waist, wide sleeves gathered into elastic cuffs, elastic waistband, classic pointed shirt collar, silver two-way zip left open.
+- Underneath: black vertical-rib knit zip-up cardigan with a high collar, silver zip open down the chest, ribbed hem visible just below the jacket.
+- Black high-waisted wide-leg trousers: double front pleats, crisp center crease, structured wool suiting, wide but STRAIGHT falling legs (not balloon, not puffy), full length with a soft break covering most of the shoes.
+- Black glossy patent leather penny loafers, classic thin sole.
+
+Monochrome black with readable textures: glossy leather, chunky ribbed knit, matte structured wool, patent shoes. Only chrome/silver accents: the sunglasses frame and the zips. No logos, no text, no other colors.</pre></div><button class="pr__more" type="button">Voir le prompt complet ↓</button></figure>
+        <figure class="wf-sheet"><img src="../../media/ressources/travelling-ia/sheet-tenue.jpg" alt="Character sheet : veste en cuir noir courte, maille zippée, pantalon large et lunettes chrome, portés par un homme invisible sur fond gris" loading="lazy" width="1600" height="900"><figcaption class="mono">Le résultat : la tenue seule, sans visage, sous plusieurs angles</figcaption></figure>
+        <ul class="rs-list">
+          <li><b>Pourquoi « homme invisible » :</b> sans tête ni mains, Genjutsu ne prend que les vêtements, pas un autre visage.</li>
+          <li><b>Fond gris uni</b> et plusieurs vues : l’IA comprend la forme de face, de 3/4 et de dos.</li>
+          <li>Si un détail cloche (ici les lunettes de travers), ne régénère pas tout : demande une retouche ciblée.</li>
+        </ul>
+        <details class="wf-more"><summary>Le prompt de retouche des lunettes</summary><figure class="pr"><div class="pr__top"><span class="pr__t mono"><i>Prompt GPT Image</i>retouche ciblée</span><button class="pr__copy" type="button">Copier</button></div><div class="pr__code"><pre>Edit the attached image. Keep EVERYTHING exactly the same (outfit, layout, background, lighting, poses), change ONLY the sunglasses:
+- On the LEFT close-up bust view and on the FRONT full-body view (middle figure): the sunglasses must face the camera perfectly straight-on, symmetrical front view, both lenses fully visible side by side, the chrome frame centered at eye height just above the collar, temples going straight back (barely visible).
+- On the 3/4 full-body view (right figure): keep the sunglasses in 3/4 view, matching the body angle.
+Same chrome wraparound design with diagonal grooves on the temples, same dark smoke lenses.</pre></div><button class="pr__more" type="button">Voir le prompt complet ↓</button></figure></details>
+      </div>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">B</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Le prompt d’intégration</h3>
+        <p class="rs-p">Redemande à Claude un prompt qui met la tenue du character sheet sur ta vidéo Seedance. Celui que j’ai utilisé :</p>
+        <figure class="pr"><div class="pr__top"><span class="pr__t mono"><i>Prompt Genjutsu · Objects swap</i>la tenue</span><button class="pr__copy" type="button">Copier</button></div><div class="pr__code"><pre>V2V — change only the clothes and glasses, nothing else. The result is @Video 1: in every frame the camera, its movement, framing, location, windows, sunset sky, light, the desk, the laptop, the chair, his face, eyes, eyebrows, skin, curly hair, expressions, lip sync, every hand gesture and its timing are the same as in the same frame of @Video 1. The only change: he now wears the leather jacket, the ribbed knit zip-up and the chrome sunglasses from @Image 1. If any sentence conflicts with @Video 1, @Video 1 wins. Output 8 seconds, 16:9, 1920×1080; frame n of the result = frame n of the original.
+
+Source roles:
+— @Video 1: the only source for everything except the clothes and the glasses — the camera and its orbit, him (face, eyes, skin, curly hair) and his performance, the office, the windows, the sky, the desk, the laptop, the light and the sound.
+— @Image 1: take only the jacket, the knit and the sunglasses (style, color, material, every detail). Do not take its grey background, the layout of the several views, the poses the clothes are laid out in, or the trousers and shoes (they are hidden behind the desk).
+
+The new outfit (worn from the first frame to the last, replacing the original black ribbed tank top and his eyeglasses):
+— Sunglasses: Y2K wraparound sport sunglasses, high-polish mirror chrome frame, diagonal grooves on the temples, dark smoke lenses, worn over his eyes in place of his eyeglasses; they sit naturally on his nose and ears and never slip, float or change shape with any head movement. The lenses reflect the windows and the sunset sky.
+— Jacket: cropped boxy black leather jacket, smooth glossy leather with soft reflections, very wide dropped shoulders, wide sleeves gathered into elastic cuffs at the wrists, elastic waistband, classic pointed shirt collar, silver two-way zip worn open. His bare arms and shoulders are now fully covered by the jacket; only his hands show, from the cuffs.
+— Underneath: black chunky vertical-rib knit zip-up with a high collar, silver zip open down the chest.
+— No hat, no jewelry, nothing else that is not in the reference.
+
+Light, shadow and dimensionality on the face exactly as in the same frame of the original: the sunset window light and the shadow side of his face, the shadows under the cheekbones, nose, jaw and chin, and the face shape stay the same; the face does not become wider, flatter or smoothed. Real skin: pores, stubble, natural tones; no AI look, no beautifying.
+
+Clothes and him: the jacket moves naturally with every gesture of the original — the leather creases at the elbows and shoulders when he raises and turns his hands, the wide sleeves slide and bunch on the forearms, the elastic cuffs stay at the wrists; the bulk of the jacket does not change any of his hand positions, gestures, posture or timing. When the camera orbits to his right side, the side and back of the jacket are consistent with the reference.
+
+Light and integration: the light on the jacket, knit and sunglasses is the light that falls on him in the original — the soft warm-cool sunset light from the windows behind him and the room light in front, same direction and brightness; glossy highlights on the leather and chrome follow that light; contact shadows of the collar on the neck and of the sunglasses on the face. Looking pasted on, with hard edges, no folds, or a light direction that does not match the frame = rejected.
+
+Fails: his face, hair, expressions, lip sync, gestures or timing differ from the original; the face is flat-lit, smoothed or changes shape; the sunglasses are the wrong model, slip, float or disappear, or his old eyeglasses are still visible; bare arms or the tank top still visible; the jacket is matte, long, fitted or not cropped; jewelry or a hat added; the camera move, office, windows, desk, laptop or chair differ in any way; extra people; subtitles, music.
+
+Sound: keep the original audio track exactly as it is, completely unchanged.
+
+Once more: only change what he wears to the cropped glossy black leather jacket, the black ribbed knit zip-up and the chrome wraparound sunglasses from @Image 1; apart from this, every frame = the same frame of @Video 1.</pre></div><button class="pr__more" type="button">Voir le prompt complet ↓</button></figure>
+      </div>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">C</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Génère avec Genjutsu</h3>
+        <ol class="rs-list">
+          <li>Sur Higgsfield, ouvre <b>Genjutsu</b> et choisis le mode <b>Objects swap</b> (pas Motion transfer).</li>
+          <li>En vidéo, mets <b>le résultat Seedance</b> de l’étape 1.</li>
+          <li>En image, mets <b>le character sheet</b> : il devient <code>@Image 1</code>.</li>
+          <li>Colle le prompt. Vérifie que <code>@Video 1</code> et <code>@Image 1</code> sont <b>surlignés en vert</b> : sinon, Genjutsu ne les relie pas aux fichiers. Retape-les.</li>
+          <li>Lance en <b>1080p</b>.</li>
+        </ol>
+        <figure class="wf-duo">
+          <div class="wf-clip"><video src="../../media/ressources/travelling-ia/02-travelling.mp4" poster="../../media/ressources/travelling-ia/02-travelling.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono">Avant</figcaption></div>
+          <div class="wf-clip"><video src="../../media/ressources/travelling-ia/03-tenue.mp4" poster="../../media/ressources/travelling-ia/03-tenue.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono"><i>●</i>Après Genjutsu</figcaption></div>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 OBJETS -->
+  <section class="wf-step rv" id="objets">
+    <div class="wf-step__head">
+      <span class="wf-step__n">03</span>
+      <h2 class="rs-h2">Les objets</h2>
+      <p class="rs-p">À partir de là, tu peux ajouter ou modifier n’importe quel objet. Moi : des liasses de billets et des balles sur le bureau, et une arme dans la main.</p>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">A</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Les images de référence</h3>
+        <p class="rs-p">Pour les objets, <b>une vraie photo trouvée sur Google</b> marche mieux qu’une image générée. Choisis-la nette, sur <b>fond blanc uni</b>, avec l’objet seul.</p>
+        <div class="wf-refs">
+          <figure class="wf-ref"><img src="../../media/ressources/travelling-ia/ref-billet.jpg" alt="Billet de 50 euros" loading="lazy"><figcaption class="mono">@Image 1 · billet de 50 €</figcaption></figure>
+          <figure class="wf-ref"><img src="../../media/ressources/travelling-ia/ref-balle.jpg" alt="Une cartouche en laiton sur fond blanc" loading="lazy"><figcaption class="mono">@Image 2 · cartouche</figcaption></figure>
+          <figure class="wf-ref"><img src="../../media/ressources/travelling-ia/ref-arme.jpg" alt="Pistolet noir de profil (réplique airsoft)" loading="lazy"><figcaption class="mono">@Image 3 · pistolet (réplique airsoft)</figcaption></figure>
+        </div>
+        <ul class="rs-list">
+          <li><b>L’arme :</b> ChatGPT bride les armes réalistes et sort un rendu « jouet en plastique ». La solution : la photo produit d’une réplique airsoft.</li>
+          <li><b>La balle :</b> évite les PNG avec un damier gris et blanc imprimé dans l’image, Genjutsu le recopie. Prends une photo sur fond blanc.</li>
+          <li>Ajoute les images <b>dans l’ordre</b> du prompt : billet, balle, arme.</li>
+        </ul>
+        <details class="wf-more"><summary>Option : générer une planche de billets avec GPT Image</summary><figure class="pr"><div class="pr__top"><span class="pr__t mono"><i>Prompt GPT Image</i>planche de liasses de 50 €</span><button class="pr__copy" type="button">Copier</button></div><div class="pr__code"><pre>Real photograph, product reference sheet of prop movie money for a film shoot: stacks of 50 euro banknotes. Plain flat light grey background (#D9D9D9), soft studio lighting with one soft key light from the top left, natural soft contact shadows, shot on a 100mm lens, ultra sharp, true photographic realism — not a 3D render, not a cartoon, not a game asset.
+
+The banknotes: 50 euro notes, orange-brown dominant color, euro series design (architecture window and bridge motif, map of Europe, stars), slightly used real paper texture with tiny creases, subtle sheen on the security strip and hologram. Each stack about 2 cm thick (around 100 notes), notes neatly aligned but with slightly uneven edges like real stacked cash, held by a thin white-and-beige paper band around the middle.
+
+Layout, 16:9, 6 views at the same scale, evenly spaced, with small labels:
+— a single stack seen from directly above
+— a single stack seen from the side, showing its thickness, the layered paper edges and the band
+— a single stack at three-quarter view
+— a single loose banknote lying flat, front side
+— a casual pile of about 10 stacks stacked on top of each other, slightly messy, as they would sit on a desk
+— 3 stacks fanned out with a few loose notes sliding off on the surface.
+
+Exactly the same banknotes and stacks in every view. No hands, no people, no wallet, no bag, no other objects.</pre></div><button class="pr__more" type="button">Voir le prompt complet ↓</button></figure></details>
+      </div>
+    </div>
+
+    <div class="wf-sub">
+      <span class="wf-sub__n">B</span>
+      <div class="wf-sub__body">
+        <h3 class="rs-h3">Tout en une seule passe</h3>
+        <p class="rs-p">Billets, balles et arme dans <b>un seul prompt</b>, à partir de la vidéo avec la tenue en 1080p. Même réglage : Genjutsu en mode <b>Objects swap</b>.</p>
+        <figure class="pr"><div class="pr__top"><span class="pr__t mono"><i>Prompt Genjutsu · Objects swap</i>billets, balles et arme</span><button class="pr__copy" type="button">Copier</button></div><div class="pr__code"><pre>V2V — add only money and cartridges on the desk and a pistol in his right hand, nothing else changes. The result is @Video 1: in every frame the camera and its orbit, framing, office, windows, sky, light, the desk, the laptop, the chair, him (face, sunglasses, curly hair, skin texture, leather jacket), his expressions, lip sync, every hand and arm movement and its timing are the same as in the same frame of @Video 1. Keep the full sharpness and fine detail of @Video 1: no smoothing, no softening, no waxy skin, no loss of hair or leather texture. If any sentence conflicts with @Video 1, @Video 1 wins. Output 8 seconds, 16:9, 1920×1080, 24 fps; frame n of the result = frame n of the original.
+
+Source roles:
+— @Video 1: the only source for everything except the added objects.
+— @Image 1: the 50 euro banknote — take only its design, colors and size for every note. Do not take its flat framing or its background.
+— @Image 2: the cartridge — take only its shape, brass case, copper bullet tip and finish for every cartridge. Do not take its upright angle, its size in the image or its white background.
+— @Image 3: the pistol — take only its exact model, shape, proportions, details and matte black finish. Do not take its white background or its side-on framing.
+
+1. On the desk, present and static from the first frame to the last:
+— On the left part of the desk (left side of the frame, in front of his right forearm, near the desk edge): a casual pile of about 10 thick stacks of 50 euro notes from @Image 1, each about 2 cm thick with a thin paper band in the middle, stacked slightly messily, plus 3 stacks lying flat beside the pile with a few loose notes fanned out.
+— Next to the money: about 12 loose cartridges from @Image 2 at real-world size (about 3 cm long), most lying on their side, a few standing upright.
+— They stay locked to the desk surface like real objects; when the camera orbits and lowers, they are seen from the matching new angle and perspective. They never slide, float, flicker, change size or change number, never cover his hands or the laptop, and his hands never pass through them.
+
+2. In his right hand (the hand on the left side of the frame, the one he points with), from the first frame to the last:
+— The black pistol from @Image 3, held with a relaxed natural grip: three fingers and the thumb around the grip, index finger straight along the side of the slide above the trigger guard, never on the trigger.
+— The muzzle always points up toward the ceiling or sideways to the left of the frame — never toward the camera, never toward the lens, never toward the viewer, in any frame.
+— His right hand and arm make exactly the same movements, positions and timing as in the original; the pistol follows the hand as if it were part of it. When he raises or points the hand, the pistol is raised with it, tilted upward. When the hand comes down flat near the money, the pistol lies in the hand just above the money without touching or moving it. When the hand goes behind the laptop, the pistol is hidden with it.
+— The pistol keeps exactly the same size, shape and model in every frame, solid and rigid, real-world scale (about the length of his hand); it never bends, melts, duplicates, disappears or passes through his fingers, the desk, the money or the laptop. His left hand stays empty and unchanged.
+
+Light and integration: every added object is lit by the same light as that spot in the original — the soft sunset light from the windows behind him and the room light in front — same direction and brightness; soft contact shadows under every stack and cartridge; warm reflections on the brass and copper; subtle soft highlights on the edges of the black slide; contact shadows of the fingers on the grip. Looking pasted on, flat, floating or with a mismatched light direction = rejected.
+
+Fails: his face, sunglasses, jacket, gestures, lip sync or timing differ from the original; the image is softer or smoother than the original; the camera move, office, desk, laptop or chair differ; the money or cartridges move, flicker, change number, size or position; cartridges oversized; wrong banknote color or design; finger on the trigger; muzzle pointing at the camera; the pistol changes shape, size or model, flickers, disappears or appears in both hands; extra people; subtitles, music, gunshots, muzzle flash, smoke.
+
+Sound: keep the original audio track exactly as it is.
+
+Once more: only add the stacks of 50 euro notes from @Image 1 and the cartridges from @Image 2 on the left of the desk, and the black pistol from @Image 3 in his right hand, muzzle never toward the camera; apart from this, every frame = the same frame of @Video 1.</pre></div><button class="pr__more" type="button">Voir le prompt complet ↓</button></figure>
+        <figure class="wf-duo">
+          <div class="wf-clip"><video src="../../media/ressources/travelling-ia/03-tenue.mp4" poster="../../media/ressources/travelling-ia/03-tenue.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono">Avant</figcaption></div>
+          <div class="wf-clip"><video src="../../media/ressources/travelling-ia/04-final.mp4" poster="../../media/ressources/travelling-ia/04-final.jpg" muted loop playsinline preload="metadata" data-auto></video><figcaption class="mono"><i>●</i>Le plan final</figcaption></div>
+        </figure>
+        <ul class="rs-list">
+          <li>Le prompt impose que <b>le canon ne pointe jamais vers la caméra</b> et que l’index reste hors de la détente.</li>
+          <li>Si un seul élément rate (souvent l’arme), <b>relance une fois</b>. Ça rate encore ? Fais deux passes, toujours à partir du rush en 1080p.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- PIÈGES -->
+  <section class="wf-step rv" id="pieges">
+    <div class="wf-step__head">
+      <span class="wf-step__n">!</span>
+      <h2 class="rs-h2">Les pièges</h2>
+      <p class="rs-p">Ce qui m’a coûté des crédits, pour que ça ne t’arrive pas.</p>
+    </div>
+    <div class="wf-traps">
+      <div class="wf-trap"><b>Photocopie de photocopie</b><p>Chaque passe Genjutsu redessine toute l’image, pas seulement l’objet. Tenue, puis billets, puis arme : à la 3<sup>e</sup> passe, la peau devient cireuse. Fais le moins de passes possible.</p></div>
+      <div class="wf-trap"><b>Le 720p par défaut</b><p>Mes premières passes sont sorties en 1280×720 au lieu de 1080p. Vérifie la résolution avant de lancer, et refais la tenue en 1080p si besoin.</p></div>
+      <div class="wf-trap"><b>Toujours tester en 480p</b><p>Sur Seedance, un brouillon coûte une fraction du rendu final. Valide le mouvement en 480p, puis passe en 1080p.</p></div>
+      <div class="wf-trap"><b>Les tags @ pas reliés</b><p>Si <code>@Video 1</code> ou <code>@Image 1</code> ne sont pas surlignés en vert, Genjutsu ignore le fichier. Retape-les à la main.</p></div>
+      <div class="wf-trap"><b>Une génération ratée ?</b><p>Relance-la telle quelle avant de toucher au prompt : le même prompt donne souvent un bon résultat au deuxième essai.</p></div>
+      <div class="wf-trap"><b>Rattraper la qualité</b><p>Upscale le résultat final (Higgsfield ou Topaz), ou recompose dans Premiere : la meilleure passe en base, et un masque autour de l’objet ajouté.</p></div>
+    </div>
+  </section>
+
+  <!-- FIN -->
+  <section class="wf-end rv">
+    <div>
+      <span class="mono rs-k">À toi de jouer</span>
+      <h2 class="rs-h2">Tu veux ce rendu <em>sur tes vidéos ?</em></h2>
+      <p class="rs-p" style="margin-top:14px">Teste le workflow toi-même, ou confie-moi le montage.</p>
+    </div>
+    <div class="wf-end__btns">
+      <a class="rs-btn rs-btn--a" href="https://higgsfield.ai?fpr=noah-5e94a0" target="_blank" rel="noopener sponsored">Essayer Higgsfield ↗</a>
+      <a class="rs-btn" data-wa href="https://wa.me/33769776056" target="_blank" rel="noopener">Demander un devis</a>
+    </div>
+  </section>
+
+  <footer class="foot mono">
+    <span>© 2026 Mockup Production</span>
+    <a href="../">← Toutes les ressources</a>
+    <a href="../../">Retour au portfolio</a>
+  </footer>
+</main>
+
+<script src="../ressources.js?v=202611300700"></script>
+</body>
+</html>
